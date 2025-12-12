@@ -41,7 +41,7 @@ pip install requests
 
 **Export to CSV (default):**
 ```bash
-./fetch_commits.py CamberCloud-Inc spartan-tridoan \
+./fetch_commits.py {ORGANIZATION} {USER} \
   --token YOUR_GITHUB_TOKEN \
   --start-date 2023-01-01 \
   --end-date 2025-12-09 > commits.csv
@@ -49,7 +49,7 @@ pip install requests
 
 **With date range and verbose output:**
 ```bash
-./fetch_commits.py CamberCloud-Inc spartan-tridoan \
+./fetch_commits.py {ORGANIZATION} {USER} \
   --token YOUR_GITHUB_TOKEN \
   --start-date 2024-01-01 \
   --end-date 2024-12-31 \
@@ -58,21 +58,21 @@ pip install requests
 
 **JSON output:**
 ```bash
-./fetch_commits.py CamberCloud-Inc spartan-tridoan \
+./fetch_commits.py {ORGANIZATION} {USER} \
   --token YOUR_GITHUB_TOKEN \
   --format json > commits.json
 ```
 
 **Simple text format:**
 ```bash
-./fetch_commits.py CamberCloud-Inc spartan-tridoan \
+./fetch_commits.py {ORGANIZATION} {USER} \
   --token YOUR_GITHUB_TOKEN \
   --format simple
 ```
 
 **Detailed text format:**
 ```bash
-./fetch_commits.py CamberCloud-Inc spartan-tridoan \
+./fetch_commits.py {ORGANIZATION} {USER} \
   --token YOUR_GITHUB_TOKEN \
   --format detailed
 ```
